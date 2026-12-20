@@ -11,7 +11,7 @@ import {fileURLToPath} from 'node:url';
 
 const root = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const buildDir = join(root, '_build');
-const uuid = 'rounded-window-corners@choco2233';
+const uuid = 'round-corner@wangwindow';
 const chineseCatalog = join(root, 'po', 'zh_CN.po');
 const template = join(buildDir, `${uuid}.pot`);
 

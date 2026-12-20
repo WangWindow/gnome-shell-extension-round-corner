@@ -29,7 +29,7 @@ In the disposable GNOME user session:
 
 ```sh
 npm run install-extension
-gnome-extensions enable rounded-window-corners@choco2233
+gnome-extensions enable round-corner@wangwindow
 ```
 
 Start Shell with GJS diagnostics when reproducing in a fresh session, using the documented runtime syntax for the target distribution. For GNOME 49 and later, the GJS guide documents:
